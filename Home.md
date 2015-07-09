@@ -40,7 +40,7 @@
       格式：JSON
       result: 0 正常 1 navid错误
       示例：
-  {
+  tab{
      "result": 0,
      "data": 
      [
@@ -57,7 +57,7 @@
 	    "thumbnail": "[{\"src\":\"\\/uploads\\/image\\/20150510\\/20150510122848_89661.jpg\"}]"
         }
      ]
-   }
+   }tab
 ## 3. 获取文章详情
   Http协议地址：http://clinic.coolkeji.com/api/essay
   方法：GET
