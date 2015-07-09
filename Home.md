@@ -59,22 +59,22 @@
      ]
    }tab
 ## 3. 获取文章详情
-  Http协议地址：http://clinic.coolkeji.com/api/essay
-  方法：GET
-  传入参数：essayid
-  返回数据：
-  格式：JSON
-  result: 0 正常 1 essayid错误
-  示例：
-  {
-     "result": 0,
-     "data": 
-       {
-	  "id": "38",
-	  "navid": "53",
-	  "title": "新機登場預告-Ultherapy 極線音波拉提",
-	  "summary": "即將全新引進唯一通過美國FDA認可，採非侵入式拉提治療、無傷",
-	  "text": "...",
-	  "thumbnail": "[{\"src\":\"\\/uploads\\/image\\/20150510\\/20150510122713_40889.jpg\"}]"
-	}
-   }
+*   Http协议地址：http://clinic.coolkeji.com/api/essay
+*   方法：GET
+*   传入参数：essayid
+*   返回数据：
+*   格式：JSON
+*   result: 0 正常 1 essayid错误
+*   示例：
+*   {
+*      "result": 0,
+*      "data": 
+*        {
+* 	  "id": "38",
+* 	  "navid": "53",
+* 	  "title": "新機登場預告-Ultherapy 極線音波拉提",
+* 	  "summary": "即將全新引進唯一通過美國FDA認可，採非侵入式拉提治療、無傷",
+* 	  "text": "...",
+* 	  "thumbnail": "[{\"src\":\"\\/uploads\\/image\\/20150510\\/20150510122713_40889.jpg\"}]"
+* 	}
+*    }
