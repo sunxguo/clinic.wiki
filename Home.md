@@ -31,7 +31,7 @@
 	   "url": "http://www.psbeauty.com.tw/"
 	  }
 	]
-  }
+*  }
 ## 2.获取文章列表
       Http协议地址：http://clinic.coolkeji.com/api/essaylist
       方法：GET
@@ -39,25 +39,25 @@
       返回数据：
       格式：JSON
       result: 0 正常 1 navid错误
-      示例：
-  tab{
-     "result": 0,
-     "data": 
-     [
-        {
-	    "id": "38",
-	    "title": "新機登場預告-Ultherapy 極線音波拉提",
-	    "summary": "即將全新引進唯一通過美國FDA認可，採非侵入式拉提治療、無傷",
-	    "thumbnail": "[{\"src\":\"\\/uploads\\/image\\/20150510\\/20150510122713_40889.jpg\"}]"
-        },
-        {
-	    "id": "37",
-	    "title": "教您如何辨別肉毒桿菌素真偽",
-	    "summary": "肉毒桿菌素在醫美療程中非常普遍  但最近媒體報導坊間出現了非",
-	    "thumbnail": "[{\"src\":\"\\/uploads\\/image\\/20150510\\/20150510122848_89661.jpg\"}]"
-        }
-     ]
-   }tab
+       示例：
+    {
+       "result": 0,
+       "data": 
+       [
+          {
+  	    "id": "38",
+  	    "title": "新機登場預告-Ultherapy 極線音波拉提",
+  	    "summary": "即將全新引進唯一通過美國FDA認可，採非侵入式拉提治療、無傷",
+  	    "thumbnail": "[{\"src\":\"\\/uploads\\/image\\/20150510\\/20150510122713_40889.jpg\"}]"
+          },
+          {
+  	    "id": "37",
+  	    "title": "教您如何辨別肉毒桿菌素真偽",
+  	    "summary": "肉毒桿菌素在醫美療程中非常普遍  但最近媒體報導坊間出現了非",
+  	    "thumbnail": "[{\"src\":\"\\/uploads\\/image\\/20150510\\/20150510122848_89661.jpg\"}]"
+          }
+       ]
+     }
 ## 3. 获取文章详情
     Http协议地址：http://clinic.coolkeji.com/api/essay
     方法：GET
