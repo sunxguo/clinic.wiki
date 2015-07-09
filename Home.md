@@ -5,7 +5,7 @@
 
 ****************************************************
 
-# 1.获取导航
+## 1.获取导航
   Http协议地址：http://clinic.coolkeji.com/api/nav
   方法：GET
   传入参数：appid
@@ -32,7 +32,7 @@
 	  }
 	]
   }
-# 2.获取文章列表
+## 2.获取文章列表
   Http协议地址：http://clinic.coolkeji.com/api/essaylist
   方法：GET
   传入参数：navid
@@ -58,7 +58,7 @@
         }
      ]
    }
-# 3. 获取文章详情
+## 3. 获取文章详情
   Http协议地址：http://clinic.coolkeji.com/api/essay
   方法：GET
   传入参数：essayid
