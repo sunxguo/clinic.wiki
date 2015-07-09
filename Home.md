@@ -31,7 +31,7 @@
 	   "url": "http://www.psbeauty.com.tw/"
 	  }
 	]
-*  }
+  }
 ## 2.获取文章列表
       Http协议地址：http://clinic.coolkeji.com/api/essaylist
       方法：GET
