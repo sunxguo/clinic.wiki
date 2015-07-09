@@ -33,13 +33,13 @@
 	]
   }
 ## 2.获取文章列表
-  Http协议地址：http://clinic.coolkeji.com/api/essaylist
-  方法：GET
-  传入参数：navid
-  返回数据：
-  格式：JSON
-  result: 0 正常 1 navid错误
-  示例：
+      Http协议地址：http://clinic.coolkeji.com/api/essaylist
+      方法：GET
+      传入参数：navid
+      返回数据：
+      格式：JSON
+      result: 0 正常 1 navid错误
+      示例：
   {
      "result": 0,
      "data": 
