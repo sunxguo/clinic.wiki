@@ -14,7 +14,7 @@
     result: 0 正常 1 appid错误
     备注：如果type为6（网页超链接），则会有url字段
     示例：
- `` {
+    {
      "result": 0,
      "data": [
         {
