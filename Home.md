@@ -127,24 +127,24 @@
          ]
      }
 ## 6.获取首页滚动图
-      Http协议地址：http://clinic.coolkeji.com/api/sliderlist
-      方法：GET
-      传入参数：appid
-      返回数据：
-      格式：JSON
-      result: 0 正常 1 appid错误
-       示例：
-{
-    "result": 0,
-    "data": [
-        {
-            "src": "http://clinic.coolkeji.com/uploads/image/20150515/20150515180159_46493.jpg"
-        },
-        {
-            "src": "http://clinic.coolkeji.com/uploads/image/20150509/20150509213203_77749.gif"
-        },
-        {
-            "src": "http://clinic.coolkeji.com/uploads/image/20150509/20150509213216_53168.gif"
-        }
-    ]
-}
+        Http协议地址：http://clinic.coolkeji.com/api/sliderlist
+        方法：GET
+        传入参数：appid
+        返回数据：
+        格式：JSON
+        result: 0 正常 1 appid错误
+         示例：
+  {
+      "result": 0,
+      "data": [
+          {
+              "src": "http://clinic.coolkeji.com/uploads/image/20150515/20150515180159_46493.jpg"
+          },
+          {
+              "src": "http://clinic.coolkeji.com/uploads/image/20150509/20150509213203_77749.gif"
+          },
+          {
+              "src": "http://clinic.coolkeji.com/uploads/image/20150509/20150509213216_53168.gif"
+          }
+      ]
+  }
