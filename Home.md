@@ -32,7 +32,7 @@
 	  }
 	]
   }
-## 2.获取文章列表
+## 2.获取文章列表(type=3)
       Http协议地址：http://clinic.coolkeji.com/api/essaylist
       方法：GET
       传入参数：navid
@@ -78,3 +78,73 @@
   	  "thumbnail": "[{\"src\":\"\\/uploads\\/image\\/20150510\\/20150510122713_40889.jpg\"}]"
   	}
      }
+## 4. 获取单篇文章(type=1)
+    Http协议地址：http://clinic.coolkeji.com/api/content
+    方法：GET
+    传入参数：navid
+    返回数据：
+    格式：JSON
+    result: 0 正常 1 navid错误
+    示例：
+    {
+       "result": 0,
+       "data": {
+           "navid": "48",
+           "text": "内容"
+       }
+    }
+## 5.获取表单列表(type=4)
+      Http协议地址：http://clinic.coolkeji.com/api/formlist
+      方法：GET
+      传入参数：navid
+      返回数据：
+      格式：JSON
+      result: 0 正常 1 navid错误
+       示例：
+       {
+         "result": 0,
+         "data": [
+             {
+                 "name": "姓名",
+                 "type": "short"
+             },
+             {
+                 "name": "居住地",
+                 "type": "short"
+             },
+             {
+                 "name": "年齡",
+                "type": "short"
+             },
+             {
+                 "name": "聯絡方式",
+                 "type": "short"
+             },
+             {
+                 "name": "想要諮詢的問題",
+                 "type": "long"
+             }
+         ]
+     }
+## 6.获取首页滚动图
+      Http协议地址：http://clinic.coolkeji.com/api/sliderlist
+      方法：GET
+      传入参数：appid
+      返回数据：
+      格式：JSON
+      result: 0 正常 1 appid错误
+       示例：
+{
+    "result": 0,
+    "data": [
+        {
+            "src": "http://clinic.coolkeji.com/uploads/image/20150515/20150515180159_46493.jpg"
+        },
+        {
+            "src": "http://clinic.coolkeji.com/uploads/image/20150509/20150509213203_77749.gif"
+        },
+        {
+            "src": "http://clinic.coolkeji.com/uploads/image/20150509/20150509213216_53168.gif"
+        }
+    ]
+}
