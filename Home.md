@@ -105,22 +105,27 @@
          "result": 0,
          "data": [
              {
+                 "id": "66",
                  "name": "姓名",
                  "type": "short"
              },
              {
+                 "id": "67",
                  "name": "居住地",
                  "type": "short"
              },
              {
+                 "id": "68",
                  "name": "年齡",
                 "type": "short"
              },
              {
+                 "id": "69",
                  "name": "聯絡方式",
                  "type": "short"
              },
              {
+                 "id": "70",
                  "name": "想要諮詢的問題",
                  "type": "long"
              }
