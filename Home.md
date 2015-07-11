@@ -148,3 +148,24 @@
           }
       ]
   }
+## 7.提交表单数据
+      Http协议地址：http://clinic.coolkeji.com/api/formdata
+      方法：POST
+      传入参数：data
+      返回数据：
+      格式：JSON
+      result: 0 正常 
+       示例：
+       {
+          "device": 1,
+          "formdata": [
+            {
+              "formid": 9,
+              "value": "notice"
+            },
+            {
+              "formid": 10,
+              "value": "msg"
+            }
+          ]
+        }
