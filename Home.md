@@ -169,7 +169,7 @@
         }
       返回数据：
       格式：JSON
-      result: 0 正常 1 navid错误
+      result: 0 正常 
        示例：
        {
          "result": 0
