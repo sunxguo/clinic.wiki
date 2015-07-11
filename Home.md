@@ -28,7 +28,7 @@
 	   "name": "整達情報",
 	   "icon": "http://clinic.coolkeji.com/assets/images/mobile/zdqb.png",
 	   "type": "6",
-	   "url": "http://www.psbeauty.com.tw/"
+	   "link": "http://www.psbeauty.com.tw/"
 	  }
 	]
   }
