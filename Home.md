@@ -151,13 +151,11 @@
 ## 7.提交表单数据
       Http协议地址：http://clinic.coolkeji.com/api/formdata
       方法：POST
-      传入参数：data
-      返回数据：
+      传入参数：参数名：data(包含device和formdata)  
       格式：JSON
-      result: 0 正常 
-       示例：
+      示例：
        {
-          "device": 1,
+          "device": 1, //来自设备类型 0:网页 1:Android 2:IOS
           "formdata": [
             {
               "formid": 9,
@@ -169,3 +167,10 @@
             }
           ]
         }
+      返回数据：
+      格式：JSON
+      result: 0 正常 1 navid错误
+       示例：
+       {
+         "result": 0
+       }
