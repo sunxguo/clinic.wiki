@@ -179,3 +179,15 @@
        {
          "result": 0
        }
+## 8.检查新版本
+      Http协议地址：http://clinic.coolkeji.com/api/update
+      方法：GET
+      传入参数：无
+      返回数据：格式：XML
+      示例：
+       <?xml version="1.0" encoding="utf-8"?>
+       <info>
+         <version>1.0</version>
+         <url>http://clinic.coolkeji.com/uploads/Cosmetology.apk</url>
+         <description>检查到最新版本，请及时更新！</description>
+       </info>
